@@ -1,0 +1,38 @@
+{
+    "PAPEL IMPRESSORA 110CM": {
+        "quantidade": 2,
+        "localizacao": "EMPRESA",
+        "categoria": "PAPEL",
+        "descricao": "ROLOS DE PAPEL"
+    },
+    "PAPEL IMPRESSORA 90CM": {
+        "quantidade": 3,
+        "localizacao": "EMPRESA",
+        "categoria": "PAPEL",
+        "descricao": "ROLOS DE PAPEL"
+    },
+    "TINTA IMPRESSORAS AZUL": {
+        "quantidade": 8,
+        "localizacao": "EMPRESA",
+        "categoria": "TINTA AZUL",
+        "descricao": "GARRAFA DE TINTA"
+    },
+    "TINTA IMPRESSORAS PRETA": {
+        "quantidade": 5,
+        "localizacao": "EMPRESA",
+        "categoria": "TINTA PRETA",
+        "descricao": "GARRAFA DE TINTA"
+    },
+    "TINTA IMPRESSORAS AMARELA": {
+        "quantidade": 3,
+        "localizacao": "EMPRESA",
+        "categoria": "TINTA AMARELA",
+        "descricao": "GARRAFA DE TINTA"
+    },
+    "TINTA IMPRESSORAS VERMELHO": {
+        "quantidade": 6,
+        "localizacao": "EMPRESA",
+        "categoria": "TINTA VERMELHO",
+        "descricao": "GARRAFA DE TINTA"
+    }
+}
